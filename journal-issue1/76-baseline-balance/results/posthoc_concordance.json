@@ -1,0 +1,19 @@
+{
+ "trials_ge2_tables_lt0.01": 39,
+ "expected_indep_tables": 3.2832229733244085,
+ "trials_ge2_distinct_families": 21,
+ "expected_distinct_families": 2.0488036686825644,
+ "trials_all_low_tables_race_family": 13,
+ "trials_all_low_tables_same_single_family": 18,
+ "family_combinations": {
+  "race_ethnicity": 13,
+  "other+race_ethnicity": 8,
+  "race_ethnicity+sex": 8,
+  "other": 5,
+  "age+race_ethnicity": 2,
+  "other+sex": 2,
+  "age+sex": 1
+ },
+ "trials_ge2_excl_race_family": 11,
+ "expected_excl_race_family": 1.5711633282880315
+}

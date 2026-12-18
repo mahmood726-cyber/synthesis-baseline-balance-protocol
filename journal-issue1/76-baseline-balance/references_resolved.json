@@ -1,0 +1,128 @@
+[
+ {
+  "key": "senn1994",
+  "pmid": "7997705",
+  "arxiv": null,
+  "doi": "10.1002/sim.4780131703",
+  "year": "1994",
+  "title": "Testing for baseline balance in clinical trials",
+  "text": "Senn S. Testing for baseline balance in clinical trials. Stat Med. 1994;13(17):1715-26. PMID: 7997705. doi:10.1002/sim.4780131703"
+ },
+ {
+  "key": "roberts1999",
+  "pmid": "10406763",
+  "arxiv": null,
+  "doi": "10.1136/bmj.319.7203.185",
+  "year": "1999",
+  "title": "Understanding controlled trials: baseline imbalance in randomised controlled trials",
+  "text": "Roberts C, Torgerson DJ. Understanding controlled trials: baseline imbalance in randomised controlled trials. BMJ. 1999;319(7203):185. PMID: 10406763. doi:10.1136/bmj.319.7203.185"
+ },
+ {
+  "key": "consort",
+  "pmid": "20332509",
+  "arxiv": null,
+  "doi": "10.1136/bmj.c332",
+  "year": "2010",
+  "title": "CONSORT 2010 statement: updated guidelines for reporting parallel group randomised trials",
+  "text": "Schulz KF, Altman DG, Moher D. CONSORT 2010 statement: updated guidelines for reporting parallel group randomised trials. BMJ. 2010;340:c332. PMID: 20332509. doi:10.1136/bmj.c332"
+ },
+ {
+  "key": "carlisle2017",
+  "pmid": "28580651",
+  "arxiv": null,
+  "doi": "10.1111/anae.13938",
+  "year": "2017",
+  "title": "Data fabrication and other reasons for non-random sampling in 5087 randomised, controlled trials in anaesthetic and general medical journals",
+  "text": "Carlisle JB. Data fabrication and other reasons for non-random sampling in 5087 randomised, controlled trials in anaesthetic and general medical journals. Anaesthesia. 2017;72(8):944-952. PMID: 28580651. doi:10.1111/anae.13938"
+ },
+ {
+  "key": "tausk",
+  "pmid": null,
+  "arxiv": "2209.00131",
+  "doi": "10.48550/arXiv.2209.00131",
+  "year": "2022",
+  "title": "On the incorrect use of Carlisle's method for dichotomous variables",
+  "text": "Tausk DV. On the incorrect use of Carlisle's method for dichotomous variables. arXiv:2209.00131 (preprint, 2022). doi:10.48550/arXiv.2209.00131"
+ },
+ {
+  "key": "bolland2023",
+  "pmid": "36584733",
+  "arxiv": null,
+  "doi": "10.1016/j.jclinepi.2022.12.018",
+  "year": "2023",
+  "title": "Distributions of baseline categorical variables were different from the expected distributions in randomized trials with integrity concerns",
+  "text": "Bolland MJ, Gamble GD, Avenell A, Cooper DJ, Grey A. Distributions of baseline categorical variables were different from the expected distributions in randomized trials with integrity concerns. J Clin Epidemiol. 2023;154:117-124. PMID: 36584733. doi:10.1016/j.jclinepi.2022.12.018"
+ },
+ {
+  "key": "bolland2025",
+  "pmid": "39829675",
+  "arxiv": null,
+  "doi": "10.1098/rsos.240170",
+  "year": "2025",
+  "title": "Accuracy and distribution of baseline categorical variables and p-values in spine randomized controlled trials",
+  "text": "Bolland MJ, Avenell A, Grey A. Accuracy and distribution of baseline categorical variables and p-values in spine randomized controlled trials. R Soc Open Sci. 2025;12(1):240170. PMID: 39829675. doi:10.1098/rsos.240170"
+ },
+ {
+  "key": "barnett",
+  "pmid": "37360941",
+  "arxiv": null,
+  "doi": "10.12688/f1000research.123002.2",
+  "year": "2022",
+  "title": "Automated detection of over- and under-dispersion in baseline tables in randomised controlled trials",
+  "text": "Barnett A. Automated detection of over- and under-dispersion in baseline tables in randomised controlled trials. F1000Res. 2022;11:783. PMID: 37360941. doi:10.12688/f1000research.123002.2"
+ },
+ {
+  "key": "sherry2023",
+  "pmid": "37827064",
+  "arxiv": null,
+  "doi": "10.1016/j.ejca.2023.113357",
+  "year": "2023",
+  "title": "Prevalence and implications of significance testing for baseline covariate imbalance in randomised cancer clinical trials: The Table 1 Fallacy",
+  "text": "Sherry AD, Msaouel P, McCaw ZR, Abi Jaoude J, Hsu EJ, Kouzy R, et al. Prevalence and implications of significance testing for baseline covariate imbalance in randomised cancer clinical trials: The Table 1 Fallacy. Eur J Cancer. 2023;194:113357. PMID: 37827064. doi:10.1016/j.ejca.2023.113357"
+ },
+ {
+  "key": "zarin2011",
+  "pmid": "21366476",
+  "arxiv": null,
+  "doi": "10.1056/NEJMsa1012065",
+  "year": "2011",
+  "title": "The ClinicalTrials.gov results database--update and key issues",
+  "text": "Zarin DA, Tse T, Williams RJ, Califf RM, Ide NC. The ClinicalTrials.gov results database--update and key issues. N Engl J Med. 2011;364(9):852-60. PMID: 21366476. doi:10.1056/NEJMsa1012065"
+ },
+ {
+  "key": "tse2018",
+  "pmid": "29802130",
+  "arxiv": null,
+  "doi": "10.1136/bmj.k1452",
+  "year": "2018",
+  "title": "How to avoid common problems when using ClinicalTrials.gov in research: 10 issues to consider",
+  "text": "Tse T, Fain KM, Zarin DA. How to avoid common problems when using ClinicalTrials.gov in research: 10 issues to consider. BMJ. 2018;361:k1452. PMID: 29802130. doi:10.1136/bmj.k1452"
+ },
+ {
+  "key": "strobe",
+  "pmid": "17941714",
+  "arxiv": null,
+  "doi": "10.1371/journal.pmed.0040296",
+  "year": "2007",
+  "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+  "text": "von Elm E, Altman DG, Egger M, Pocock SJ, Gøtzsche PC, Vandenbroucke JP. The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies. PLoS Med. 2007;4(10):e296. PMID: 17941714. doi:10.1371/journal.pmed.0040296"
+ },
+ {
+  "key": "almarzouki2005",
+  "pmid": "16052019",
+  "arxiv": null,
+  "doi": "10.1136/bmj.331.7511.267",
+  "year": "2005",
+  "title": "Are these data real? Statistical methods for the detection of data fabrication in clinical trials",
+  "text": "Al-Marzouki S, Evans S, Marshall T, Roberts I. Are these data real? Statistical methods for the detection of data fabrication in clinical trials. BMJ. 2005;331(7511):267-70. PMID: 16052019. doi:10.1136/bmj.331.7511.267"
+ },
+ {
+  "key": "carlisle2021",
+  "pmid": "33040331",
+  "arxiv": null,
+  "doi": "10.1111/anae.15263",
+  "year": "2021",
+  "title": "False individual patient data and zombie randomised controlled trials submitted to Anaesthesia",
+  "text": "Carlisle JB. False individual patient data and zombie randomised controlled trials submitted to Anaesthesia. Anaesthesia. 2021;76(4):472-479. PMID: 33040331. doi:10.1111/anae.15263"
+ }
+]

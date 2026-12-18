@@ -1,0 +1,11 @@
+# Independent stage-2 implementation: assumptions (from PROTOCOL.md only)
+- Input rows: split=='main'; main = RANDOMIZED, pos = NON_RANDOMIZED, neg = main & INDUSTRY & masking DOUBLE/TRIPLE/QUADRUPLE & phase PHASE3 & base_eq_started. No stage-1 exclusions re-applied (rows taken as given; strat_any not used). 8,677 of 50,530 rows dropped for <2 non-empty categories.
+- Mid-p: P(prob<obs)+0.5P(prob=obs), ties within 1e-9 on the log-probability scale.
+- Exact: full enumeration (vectorised) if table count <= 3,000,000; k<=3 exact expectation. k>=4: observed mid-p exact where enumerable; expectation = 20,000 multivariate-hypergeometric draws mapped through the exact mid-p function. Tables above the cap (k<=3 or k>=4) use Monte Carlo only: draws' and observed mid-p estimated empirically from the same 20,000 draws (resolution 1/20000, so observed mid-p near 0 is coarse). Counts per method are in the JSON. Sensitivity block uses exact expectation wherever enumerable (also for k>=4).
+- Tail interval: Garwood 95% limits on O, widened about O by sqrt(phi), phi=max(1, sum_trial(sum(I-p))^2 / max(O,1)); E known.
+- Body/other ratios: O/E; SE = max(Poisson sqrt(O)/E, trial-cluster linearised sqrt(sum_c(sum(I-R q))^2)/E); 95% interval on log scale (R*exp(+-1.96 SE/R)); O=0 -> Garwood upper/E. Verdict vs 1.15.
+- Window E = P(mid-p<0.05) - P(mid-p<1e-4) per table.
+- Trials with >=2 tables at mid-p<0.01: expected = sum over trials of Poisson-binomial P(>=2) with per-table P(mid-p<0.01).
+- Differs/equal body ratio: log-scale SEs combined in quadrature.
+- Seeds: default_rng([7612018, row index]). Not reproduced against any other implementation.
+- The main stratum has 39,375 tables (protocol text expected ~37,600).

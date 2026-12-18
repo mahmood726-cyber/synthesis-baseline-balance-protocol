@@ -1,0 +1,154 @@
+{
+ "body_margin": 1.15,
+ "body_margin_rule": "smallest candidate in (1.10,1.15,1.20,1.25,1.30,1.40,1.50) with P(consistent|true ratio 1, dispersion 2.0) >= 0.90, simulated with 400 reps on expected body counts",
+ "expected_main_E_body_approx": 1657.3418209485476,
+ "expected_main_tables_approx": 37592,
+ "main": {
+  "E_body": 414.3354552371369,
+  "E_p<0.01": 75.91852639903809,
+  "E_tail_p<1e-4": 0.6337170183738579,
+  "tables": 9398,
+  "trials": 4564
+ },
+ "neg": {
+  "E_body": 45.74367152735344,
+  "E_p<0.01": 8.949823916915026,
+  "E_tail_p<1e-4": 0.08448843861405628,
+  "tables": 955,
+  "trials": 474
+ },
+ "note": "expected counts only; observed p values are not read in this function",
+ "pos": {
+  "E_body": 21.482910268794594,
+  "E_p<0.01": 3.7130204594949365,
+  "E_tail_p<1e-4": 0.02687158280781674,
+  "tables": 535,
+  "trials": 278
+ },
+ "power_body": {
+  "body phi=1.0 true=1.0": {
+   "consistent with chance": 1.0,
+   "excess": 0.0,
+   "inconclusive": 0.0
+  },
+  "body phi=1.0 true=1.1": {
+   "consistent with chance": 0.4925,
+   "excess": 0.0,
+   "inconclusive": 0.5075
+  },
+  "body phi=1.0 true=1.2": {
+   "consistent with chance": 0.0,
+   "excess": 0.4525,
+   "inconclusive": 0.5475
+  },
+  "body phi=1.0 true=1.3": {
+   "consistent with chance": 0.0,
+   "excess": 1.0,
+   "inconclusive": 0.0
+  },
+  "body phi=1.0 true=1.5": {
+   "consistent with chance": 0.0,
+   "excess": 1.0,
+   "inconclusive": 0.0
+  },
+  "body phi=1.0 true=2.0": {
+   "consistent with chance": 0.0,
+   "excess": 1.0,
+   "inconclusive": 0.0
+  },
+  "body phi=2.0 true=1.0": {
+   "consistent with chance": 0.9925,
+   "excess": 0.0,
+   "inconclusive": 0.0075
+  },
+  "body phi=2.0 true=1.1": {
+   "consistent with chance": 0.2925,
+   "excess": 0.0,
+   "inconclusive": 0.7075
+  },
+  "body phi=2.0 true=1.2": {
+   "consistent with chance": 0.0025,
+   "excess": 0.27,
+   "inconclusive": 0.7275
+  },
+  "body phi=2.0 true=1.3": {
+   "consistent with chance": 0.0,
+   "excess": 0.98,
+   "inconclusive": 0.02
+  },
+  "body phi=2.0 true=1.5": {
+   "consistent with chance": 0.0,
+   "excess": 1.0,
+   "inconclusive": 0.0
+  },
+  "body phi=2.0 true=2.0": {
+   "consistent with chance": 0.0,
+   "excess": 1.0,
+   "inconclusive": 0.0
+  },
+  "body phi=3.0 true=1.0": {
+   "consistent with chance": 0.9175,
+   "excess": 0.0,
+   "inconclusive": 0.0825
+  },
+  "body phi=3.0 true=1.1": {
+   "consistent with chance": 0.21,
+   "excess": 0.0,
+   "inconclusive": 0.79
+  },
+  "body phi=3.0 true=1.2": {
+   "consistent with chance": 0.0,
+   "excess": 0.1875,
+   "inconclusive": 0.8125
+  },
+  "body phi=3.0 true=1.3": {
+   "consistent with chance": 0.0,
+   "excess": 0.8775,
+   "inconclusive": 0.1225
+  },
+  "body phi=3.0 true=1.5": {
+   "consistent with chance": 0.0,
+   "excess": 1.0,
+   "inconclusive": 0.0
+  },
+  "body phi=3.0 true=2.0": {
+   "consistent with chance": 0.0,
+   "excess": 1.0,
+   "inconclusive": 0.0
+  }
+ },
+ "power_tail_poisson": {
+  "tail true excess rate=0.0": {
+   "consistent with chance": 1.0000000000000002,
+   "excess": 0.0,
+   "inconclusive": 5.82536191796742e-20
+  },
+  "tail true excess rate=0.0005": {
+   "consistent with chance": 0.9053643106585244,
+   "excess": 2.2359249537069766e-09,
+   "inconclusive": 0.09463568710555446
+  },
+  "tail true excess rate=0.001": {
+   "consistent with chance": 0.018465468979665015,
+   "excess": 0.02103878466990261,
+   "inconclusive": 0.9604957463504405
+  },
+  "tail true excess rate=0.002": {
+   "consistent with chance": 2.7253663517414964e-11,
+   "excess": 0.9980879612649272,
+   "inconclusive": 0.0019120387078438174
+  },
+  "tail true excess rate=0.003": {
+   "consistent with chance": 4.66699507122229e-23,
+   "excess": 0.9999999999322463,
+   "inconclusive": 6.77728564849251e-11
+  },
+  "tail true excess rate=0.005": {
+   "consistent with chance": 7.1604868372421455e-50,
+   "excess": 0.9999999999999128,
+   "inconclusive": 4.0966054376819475e-32
+  }
+ },
+ "split": "pilot",
+ "tail_margin_per_table": 0.001
+}
